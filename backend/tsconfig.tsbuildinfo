@@ -1,0 +1,1 @@
+{"root":["./src/server.ts","./src/controllers/filecontroller.ts","./src/controllers/qrcontroller.ts","./src/middleware/upload.ts","./src/routes/fileroutes.ts","./src/routes/qrroutes.ts","./src/utils/filestore.ts","./src/utils/network.ts"],"version":"5.8.3"}
